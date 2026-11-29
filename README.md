@@ -1,1 +1,1 @@
-<img src="https://i.ibb.co.com/DfJZrMQg/Screenshot-4.png" width="100%" alt="Banner" />
+<img style="border-radius: 15px;" src="https://i.ibb.co.com/DfJZrMQg/Screenshot-4.png" width="100%" alt="Banner"/>
